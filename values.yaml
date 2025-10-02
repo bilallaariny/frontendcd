@@ -1,12 +1,12 @@
 image:
   client:
-    repository: repository.k8sengineers.com/apexrepo/client
+    repository: bilal0123/client
     tag: latest
 service:
   client:
     port: 4200
     type: ClusterIP
 ingress:
-  host: kubekart.k8sengineers.com
+  host: bilaldevops.online
   path:
     client: /
