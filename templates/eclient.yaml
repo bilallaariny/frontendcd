@@ -21,6 +21,5 @@ spec:
         ports:
         - name: eclient-port
           containerPort: 4200
-      imagePullSecrets:
-      - name: regcred 
+      
      
